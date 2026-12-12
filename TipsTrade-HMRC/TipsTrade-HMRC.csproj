@@ -41,7 +41,7 @@
 		<PackageReference Include="Microsoft.Extensions.Options" Version="10.0.8" />
 		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
 		<PackageReference Include="RestSharp" Version="114.0.0" />
-		<PackageReference Include="System.Text.Json" Version="10.0.8" />
+		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 		<PackageReference Include="TipsTrade.ApiClient.Core" Version="8.0.0" />
 	</ItemGroup>
 
